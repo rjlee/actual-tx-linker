@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/rjlee/actual-tx-linker/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([908dc8e](https://github.com/rjlee/actual-tx-linker/commit/908dc8e51d3e8323bfefb6abc760767cd4a1e3d3))
+
 ## [1.0.1](https://github.com/rjlee/actual-tx-linker/compare/v1.0.0...v1.0.1) (2026-12-19)
 
 
